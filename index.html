@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Measurement converter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="main">
+    <div class="outsideContainer">
+      <div class="titleContainer">
+        <h1>Measurement converter</h1>
+      </div>
+      <div class="inputContainer">
+        <input type="number" step="any" required placeholder="0.00..">
+        <select required>
+          <option selected>select</option>
+          <option>lbs</option>
+          <option>kg</option>
+          <option>in</option>
+          <option>cm</option>
+          <option>feet</option>
+          <option>meters</option>
+          <option>km/h</option>
+          <option>mp/h</option>
+          <option>gallons</option>
+          <option>litres</option>
+        </select>
+      </div>
+      <div class="outputContainer">
+        <input type="number" step="any" placeholder="....." readonly>
+        <select>
+          <option selected>select</option>
+        </select>
+      </div>
+      <button onclick="Convert()">Convert</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
